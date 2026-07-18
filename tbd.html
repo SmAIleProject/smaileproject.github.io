@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon | SmAIle Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .tbd-container {
+            text-align: center;
+            padding: 80px 20px;
+        }
+        .construction-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+    </style>
+</head>
+<body class="landing">
+
+    <div class="container tbd-container">
+        <a href="scenarios.html" class="back-link" style="position: absolute; top: 20px; left: 20px;">← Back to Scenarios</a>
+
+        <span class="construction-icon">🚧</span>
+        <h1>Work in Progress</h1>
+        <p>This learning scenario is currently being developed.</p>
+        <p>Please check back soon!</p>
+        
+        <div class="button-container" style="margin-top: 40px;">
+            <a href="scenarios.html" class="btn btn-secondary">Return to List</a>
+        </div>        <div class="site-note" style="padding: 20px; text-align: center; font-family: sans-serif;">
+            <div class="logos" style="display: flex; align-items: center; justify-content: center; gap: 20px; margin-bottom: 12px;">
+                
+                <img class="eu-mark" src="attachments/logo_eu.svg" alt="Co-funded by the European Union" style="height: 45px; width: auto; display: block;">
+                
+                <a rel="license" href="http://creativecommons.org/licenses/by/4.0/" target="_blank" style="text-decoration: none; display: block;">
+                    <img alt="Creative Commons License" style="border-width:0; height: 35px; width: auto; display: block;" src="https://i.creativecommons.org/l/by/4.0/88x31.png" />
+                </a>
+            </div>
+            
+            <div class="copyright-text">
+                <span style="font-size: 0.7rem; color: #444;">
+                    Co-founded by the Erasmus+ Programme of the European Union • 2024-1-HR01-KA220-SCH-000254267
+                </span>
+                <br>
+                <span style="font-size: 0.7rem; color: #666;">
+                    This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/" style="color: #666; text-decoration: underline;">Creative Commons Attribution 4.0 International License</a>.
+                </span>
+            </div>
+        </div>
+    </div>
+    <script>
+        // Automatic PDF Download Tracker for GoatCounter
+        document.addEventListener('click', function(event) {
+            // Find if the clicked element (or its parent) is a link
+            var target = event.target.closest('a');
+            if (!target) return;
+
+            // Check if the link points to a PDF
+            if (target.href.match(/\.pdf$/i)) {
+                // Send the event to GoatCounter
+                if (window.goatcounter && window.goatcounter.count) {
+                    window.goatcounter.count({
+                        path: 'pdf-download: ' + target.getAttribute('href'),
+                        title: 'PDF Downloaded',
+                        event: true
+                    });
+                }
+            }
+        });
+    </script>
+</body>
+</html>
