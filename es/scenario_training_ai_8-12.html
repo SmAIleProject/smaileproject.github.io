@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Entrenar la IA: ciencia y datos (8-12) | Proyecto SmAIle</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Merriweather:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="../styles.css" rel="stylesheet"/>
+<script src="../scripts.js"></script>
+<style>
+        /* Custom Theme for Training AI (Orange) */
+        body.scenario-training {
+            --hero-bg: rgba(237, 125, 49, 0.08);
+            --hero-border: rgba(237, 125, 49, 0.25);
+        }
+    </style>
+<link data-language-alternate="" href="../scenario_training_ai_8-12.html" hreflang="en" rel="alternate"/><link data-language-alternate="" href="../fr/scenario_training_ai_8-12.html" hreflang="fr" rel="alternate"/><link data-language-alternate="" href="../hr/scenario_training_ai_8-12.html" hreflang="hr" rel="alternate"/><link data-language-alternate="" href="../pt/scenario_training_ai_8-12.html" hreflang="pt-PT" rel="alternate"/><link data-language-alternate="" href="../es/scenario_training_ai_8-12.html" hreflang="es" rel="alternate"/><link data-multilingual="" href="../languages.css" rel="stylesheet"/><script data-multilingual="" defer="" src="../languages.js"></script></head>
+<body class="scenario-page scenario-training"><nav aria-label="Idioma" class="language-selector" data-multilingual=""><span class="language-label">Idioma:</span><a aria-label="English" data-language="en" href="../scenario_training_ai_8-12.html" hreflang="en" lang="en" title="English">EN<span class="language-full-name"> English</span></a><a aria-label="Français" data-language="fr" href="../fr/scenario_training_ai_8-12.html" hreflang="fr" lang="fr" title="Français">FR<span class="language-full-name"> Français</span></a><a aria-label="Hrvatski" data-language="hr" href="../hr/scenario_training_ai_8-12.html" hreflang="hr" lang="hr" title="Hrvatski">HR<span class="language-full-name"> Hrvatski</span></a><a aria-label="Português" data-language="pt" href="../pt/scenario_training_ai_8-12.html" hreflang="pt-PT" lang="pt-PT" title="Português">PT<span class="language-full-name"> Português</span></a><a aria-current="page" aria-label="Español" data-language="es" href="../es/scenario_training_ai_8-12.html" hreflang="es" lang="es" title="Español">ES<span class="language-full-name"> Español</span></a></nav>
+<a class="back-link" href="scenarios.html">← Volver a los escenarios</a>
+<div class="container">
+<div class="hero">
+<h1 data-source-id="" id="section-1">Entrenar la IA: ciencia y datos</h1>
+<p class="sub">En este taller, el alumnado de 8 a 12 años asume el papel de científicos de IA. Recoge datos del mundo real sobre señales de tráfico, entrena un modelo de IA para reconocerlas y descubre por qué la diversidad de datos es fundamental para una tecnología justa.</p>
+<p class="scenario-pdf-link"><a class="scenario-pdf-button" href="../pdfs/es/scenario_training_ai_8-12_document.pdf" target="_blank">Descargar PDF (documento)</a></p>
+<p class="sen-entry"><a href="sen-8-12.html#training-ai">Adaptaciones de accesibilidad para este escenario</a></p>
+</div>
+<div class="downloads-section">
+<h3 data-source-id="" id="section-2">Recursos y descargas</h3>
+<div class="button-container">
+<a class="btn btn-download btn-secondary" href="https://github.com/SmAIleProject/smaileproject.github.io/releases/download/materials-2026-12-29/en-scenario_training_ai_8-12_attachments.zip">Descargar anexos (.zip)</a>
+</div>
+</div>
+
+<div class="info-block">
+<p><strong>Grupo destinatario:</strong> 8–12 años</p>
+<p><strong>Duración de la actividad:</strong> Aproximadamente 155 minutos, más una sesión opcional para compartir resultados</p>
+<p><strong>Objetivo principal de aprendizaje:</strong> Las actividades buscan profundizar en la comprensión de conceptos científicos y aplicarlos a situaciones reales relacionadas con la IA y la automatización. Fomentan el pensamiento crítico mediante el análisis del rendimiento y las limitaciones de la IA. También promueven la responsabilidad humana en la toma de decisiones e inspiran la aplicación creativa de la IA.</p>
+</div>
+<h2 data-source-id="" id="section-4">Resultados de aprendizaje</h2>
+<p>Al final del proyecto, los estudiantes podrán:</p>
+<h4 data-source-id="" id="section-5">CONOCIMIENTOS Y COMPRENSIÓN:</h4>
+<ul><li>Describir en términos sencillos cómo funciona el aprendizaje automático, por ejemplo, el entrenamiento, las pruebas y los conjuntos de datos.</li><li>Explicar las diferencias básicas entre las principales categorías de señales de tráfico utilizando el vocabulario científico.</li><li>Comprender cómo puede aplicarse la IA en contextos científicos, como el reconocimiento de imágenes.</li><li>Identificar las limitaciones y posibles fuentes de error de los modelos de IA en tareas científicas reales.</li><li>Reconocer las principales consideraciones éticas al utilizar IA en la ciencia, como la confianza, la responsabilidad y la toma de decisiones.</li></ul>
+<h4 data-source-id="" id="section-6">COMPETENCIAS Y HABILIDADES:</h4>
+<ul><li>Recoger, etiquetar y organizar un conjunto de datos para entrenar y probar un modelo de IA.</li><li>Utilizar herramientas en línea como Teachable Machine para crear y evaluar modelos de IA.</li><li>Analizar los resultados de una IA y compararlos con el razonamiento científico y el análisis humano.</li><li>Comunicar los resultados con claridad mediante formatos creativos como carteles, vídeos o presentaciones orales.</li><li>Colaborar eficazmente en equipos pequeños para diseñar experimentos, comprobar hipótesis y compartir conclusiones.</li><li>Reflexionar críticamente sobre si las herramientas de IA pueden o deben sustituir el juicio humano en contextos científicos.</li></ul>
+<h4 data-source-id="" id="section-7">ACTITUDES Y VALORES:</h4>
+<ul><li>Mostrar curiosidad e iniciativa al explorar la relación entre la IA y la ciencia.</li><li>Valorar la combinación del conocimiento humano y la tecnología para resolver problemas.</li><li>Mostrar apertura a diferentes perspectivas durante los debates sobre el papel de la IA.</li><li>Reconocer la importancia de la responsabilidad ética al utilizar herramientas de IA o confiar en ellas.</li><li>Ganar confianza en el uso del lenguaje científico y las herramientas digitales para expresar y respaldar sus ideas.</li></ul>
+<h2 data-source-id="" id="section-8">Dimensión europea / conexión con Erasmus+</h2>
+<p>En el marco de una asociación Erasmus+, alumnado de diferentes países europeos colaborará en un proyecto científico común de IA que simula una investigación internacional real. Al crear conjuntamente conjuntos de imágenes, explorará cómo unos datos diversos y representativos pueden contribuir a modelos de IA más justos y fiables.</p>
+<p>Esta asociación promoverá:</p>
+<ul><li><strong>Democracia e inclusión:</strong> Todos los países contribuirán por igual al conjunto de datos compartido.</li><li><strong>Conciencia cultural:</strong> El alumnado reconocerá que incluso las herramientas científicas como la IA deben adaptarse a las diferencias regionales y culturales.</li><li><strong>Comunicación multilingüe:</strong> El alumnado intercambiará resultados y reflexiones en inglés y en sus lenguas maternas.</li></ul>
+<p><strong>Uso de la plataforma eTwinning</strong></p>
+<p>La colaboración se desarrolla mediante TwinSpace, la plataforma digital de eTwinning, donde el alumnado podrá:</p>
+<ul>
+<li>Cargar y compartir conjuntos de datos, por ejemplo, imágenes de señales de tráfico locales.</li>
+<li>Entrenar y probar modelos de IA basados en datos locales e internacionales.</li>
+<li>Compartir los resultados mediante Padlet, vídeos o presentaciones interactivas.</li>
+<li>Debatir y reflexionar sobre los desafíos éticos y científicos de la IA en foros de debate compartidos.</li>
+</ul>
+<p>Los docentes se coordinarán entre los centros mediante herramientas de eTwinning para:</p>
+<ul>
+<li>Facilitar el trabajo en equipo internacional.</li>
+<li>Garantizar que el intercambio de imágenes cumpla el RGPD.</li>
+<li>Proporcionar al alumnado un entorno seguro y moderado para presentar sus hallazgos y recibir comentarios.</li>
+</ul>
+<p><strong>Valores destacados:</strong> El escenario se ajusta a valores fundamentales de la UE promovidos por Erasmus+ y eTwinning:</p>
+<ul><li><strong>Democracia y derechos humanos:</strong> Fomentar la expresión del alumnado y cuestionar el papel de la IA en la toma de decisiones.</li><li><strong>Responsabilidad digital:</strong> Introducir los conceptos del RGPD y el uso ético de la IA y de los datos de imagen.</li><li><strong>Colaboración transfronteriza:</strong> Fomentar el sentido de identidad europea y la solidaridad mediante el trabajo conjunto.</li><li><strong>Pensamiento crítico y alfabetización mediática:</strong> Debatir los sesgos de la IA, la desinformación y la necesidad del juicio humano en contextos científicos.</li></ul>
+<h2 data-source-id="" id="section-9">1. Recursos y herramientas</h2>
+<h3 data-source-id="" id="section-10">Herramientas digitales:</h3>
+<ul>
+<li><strong>Teachable Machine:</strong> Para entrenar modelos de IA (Google; se recomienda el navegador Chrome).</li>
+<li><strong>eTwinning/TwinSpace:</strong> Para la colaboración internacional y el intercambio de archivos.</li>
+<li><strong>Padlet/Jamboard:</strong> Para reflexionar y compartir resultados.</li>
+</ul>
+<h3 data-source-id="" id="section-11">Materiales:</h3>
+<ul>
+<li>Vídeo de errores de reconocimiento de IA, por ejemplo, recopilaciones de «fallos de IA» en YouTube.</li>
+<li>Altavoces para reproducir el vídeo.</li>
+<li>Pizarra, Padlet o Jamboard para registrar las respuestas del alumnado.</li>
+<li>Tabletas o cámaras para tomar imágenes.</li>
+<li>Ordenadores portátiles o de sobremesa para cargar y organizar las imágenes.</li>
+<li>Plataformas de colaboración: eTwinning y carpetas compartidas para el intercambio internacional.</li>
+<li>Fotografías de cinco grupos étnicos generadas por IA (adjuntas).</li>
+<li>Acceso a Teachable Machine (se recomienda el navegador Chrome).</li>
+<li>Material para un estudio de caso que muestre errores de IA, mediante una imagen o un vídeo.</li>
+<li>Proyector o pantalla para presentar a la clase.</li>
+<li>Herramientas digitales de reflexión: Padlet, Microsoft Forms, Google Forms o Jamboard.</li>
+<li>Formularios o rúbricas para la evaluación entre iguales.</li>
+<li>Preguntas para el debate, impresas o proyectadas.</li>
+</ul>
+<h3 data-source-id="" id="section-12">Enlaces útiles:</h3>
+<ul>
+<li><a href="https://teachablemachine.withgoogle.com/" target="_blank">Teachable Machine</a></li>
+<li><a href="https://www.youtube.com/watch?v=KzbleMu4sWo&amp;ab_channel=ARCritic" target="_blank">Fallos divertidos en el reconocimiento de objetos</a></li>
+<li><a href="https://www.topbots.com/chihuahua-muffin-searching-best-computer-vision-api/" target="_blank">Artículo «Chihuahua o muffin»</a></li>
+<li><a href="https://teachablemachine.withgoogle.com" target="_blank">Página de entrenamiento de Teachable Machine</a></li>
+</ul>
+<h3 data-source-id="" id="section-13">Materiales de apoyo para el aula:</h3>
+<ul>
+<li>Utilizar una rúbrica docente y formularios digitales de reflexión, como Google Forms o Microsoft Forms, después de probar el modelo y debatir los resultados.</li>
+</ul>
+<h2 data-source-id="" id="section-14">2. Métodos de trabajo</h2>
+<ul>
+<li><strong>Investigación científica:</strong> Recopilar y categorizar datos del mundo real.</li>
+<li><strong>Simulación:</strong> Imitar la colaboración internacional en investigación.</li>
+<li><strong>Aprendizaje práctico:</strong> Utilizar herramientas sin programación para construir modelos de IA funcionales.</li>
+<li><strong>Debate crítico:</strong> Discutir si la IA puede reemplazar el juicio humano.</li>
+</ul>
+<h2 data-source-id="" id="section-15">Resumen de las actividades</h2>
+<div class="table-responsive">
+<table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Duración</th>
+<th>Actividad</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr><td class="activity-phase">Introducción</td><td>20 min</td><td>Motivación</td><td><ul><li>Vídeo breve de introducción.</li><li>Debate sobre errores de reconocimiento de la IA.</li><li>Papel del alumnado como investigador crítico del rendimiento de la IA.</li></ul></td></tr>
+<tr><td class="activity-phase">Investigación</td><td>45 min</td><td>Muchas caras, un mundo y señales de tráfico</td><td><ul><li>Personas e IA: actividad de clasificación sin tecnología.</li><li>Debate en grupo sobre la toma de decisiones de las personas y las máquinas.</li><li>Reflexión crítica sobre cómo «aprenden» las máquinas en comparación con las personas.</li><li>Creación de un proyecto eTwinning.</li><li>Recogida de fotografías de señales de tráfico poco habituales en diferentes países.</li><li>Clasificación de las señales de tráfico.</li><li>Debate sobre la clasificación de las señales de tráfico.</li></ul></td></tr>
+<tr><td class="activity-phase">Aplicación creativa</td><td>45 min</td><td>Conjunto de datos y modelo</td><td><ul><li>Selección del tema para la clasificación.</li><li>Recogida de imágenes con dispositivos propios o compartidas por otros centros.</li><li>Organización de los datos en categorías etiquetadas.</li><li>Debate sobre las dificultades para seleccionar y etiquetar imágenes.</li><li>Entrenamiento de modelos con Teachable Machine.</li><li>Pruebas con imágenes nuevas o desconocidas.</li><li>Análisis de la precisión de la IA e identificación de errores de clasificación.</li></ul></td></tr>
+<tr><td class="activity-phase">Reflexión</td><td>45 min</td><td>Ética y limitaciones</td><td><ul><li>Presentaciones de grupo: comparación de los resultados de la IA.</li><li>Estudio de caso: análisis de errores de IA.</li><li>Debate: «¿Puede la IA sustituir a los científicos de laboratorio?».</li><li>Comentarios y evaluación.</li><li>Compartir reflexiones con centros asociados, por ejemplo mediante Erasmus o eTwinning.</li></ul></td></tr>
+</tbody>
+</table>
+</div>
+<h2 class="activity-phase" data-source-id="" id="section-16">3. Introducción y motivación</h2>
+<h3 data-source-id="" id="section-17">Fallos divertidos de la IA</h3>
+<p>El docente presenta el escenario y proporciona información y contexto que motiven al alumnado y lo preparen para participar.</p>
+<p><strong>Objetivo:</strong> Mostrar que la IA no es perfecta.</p>
+<ul>
+<li><strong>Actividad inicial (2–3 minutos):</strong> Muestre el vídeo «Funny Object Recognition Fails» sin introducción. Deje que el alumnado disfrute de los errores divertidos de la IA.</li>
+<li><strong>Debate (5 minutos):</strong> Pregunte: «¿Qué error os ha sorprendido más? ¿Por qué?».</li>
+<li><strong>Relación con la actividad (5 minutos):</strong> Al igual que estos sistemas de IA han fallado al reconocer objetos, un modelo podría clasificar incorrectamente a personas u objetos. La misión del alumnado es ponerlo a prueba y descubrir cuándo y por qué ocurre. El alumnado actúa como equipo científico y evalúa críticamente el modelo, exigiendo explicaciones sobre sus resultados.</li>
+</ul>
+<h2 class="activity-phase" data-source-id="" id="section-18">4. Investigación y aprendizaje</h2>
+<h3 data-source-id="" id="section-19">Actividad 1: muchas caras, un mundo</h3>
+<p>El docente utiliza fotografías preparadas y generadas por IA que representan a personas de cinco grupos étnicos: personas blancas, afroamericanas, hispanas, asiáticas y de pueblos indígenas de Estados Unidos (anexo 1.1). El alumnado trabaja en grupos pequeños de tres. El docente muestra las fotografías y pregunta: «¿Cómo ven y distinguen las máquinas a las personas en las fotografías?». Los estudiantes anotan las categorías que creen que utilizan los modelos de aprendizaje automático.</p>
+<p>El alumnado utiliza el método PENSAR–ESCRIBIR–COMPARTIR EN PAREJA–PONER EN COMÚN. Cada estudiante escribe sus ideas antes de comentarlas con los otros dos miembros del grupo. A continuación, se debate. Los estudiantes concluyen que las personas se diferencian por su sexo, sus ojos, el color del pelo y otras características. El docente pregunta por qué han elegido esas categorías y explica que la clase comprobará cómo procesan los rostros humanos los modelos de aprendizaje automático y si sus predicciones eran correctas.</p>
+<p>Comente con el alumnado que los rasgos visibles no permiten determinar de forma fiable la identidad o la pertenencia étnica de una persona y que los grupos y las etiquetas elegidos para un conjunto de datos pueden introducir sesgos. La actividad brinda la oportunidad de cuestionar las decisiones de clasificación y sus limitaciones.</p>
+<h3 data-source-id="" id="section-20">Actividad 2: explorar las señales de tráfico</h3>
+<p><strong>Introducción al significado y la función de las señales de tráfico:</strong> En grupos pequeños, el alumnado propone las señales que ve cada día en su país. El docente muestra ejemplos de distintos países europeos. Debate en clase: ¿son similares o diferentes?, ¿a qué podría deberse?</p>
+<p><strong>Recogida e intercambio de imágenes:</strong> Cada grupo puede fotografiar señales locales o utilizar bancos de imágenes en línea con licencias adecuadas. Las señales pueden clasificarse como «Stop», «Peatones», «Advertencia» o «Prohibido», o bien en tres categorías principales: señales de reglamentación, de advertencia y de indicación.</p>
+<p>El alumnado etiqueta y carga sus imágenes en una carpeta compartida con los centros asociados, como TwinSpace o una carpeta vinculada de Google Drive. Los centros asociados pueden hacer lo mismo. Cada clase descarga un conjunto de datos compartido con señales de distintos países.</p>
+<p>En grupos, el alumnado clasifica las señales por país de origen o según las tres categorías principales. El docente y los estudiantes debaten por qué han elegido sus agrupaciones, dónde se han equivocado y qué significa cada señal.</p>
+<h2 class="activity-phase" data-source-id="" id="section-21">5. Aplicación creativa</h2>
+<h3 data-source-id="" id="section-22">Actividad 3: las personas enseñan a la máquina</h3>
+<p>Elija un tema para clasificar imágenes, reúna imágenes y organícelas en categorías etiquetadas. Comente con el alumnado las dificultades para seleccionar y etiquetar ejemplos. Abra Teachable Machine y muestre cómo entrenar un modelo con conjuntos de imágenes, por ejemplo, de semáforos o rostros humanos.</p>
+<p>El alumnado prueba el modelo con imágenes nuevas o desconocidas, por ejemplo, proporcionadas por otro grupo o centro. Analiza los resultados en una tabla: ¿ha acertado la IA?, ¿dónde ha fallado y por qué?</p>
+<ol><li>Pulse «Get Started» y elija «Image Project» y «Standard image model».</li><li>Pulse «Add a class» para cada categoría, por ejemplo, «Convexas» y «Cóncavas», y cargue o capture imágenes para cada una.</li><li>Pulse «Train Model» y espere unos segundos.</li><li>Pruebe el modelo con una imagen nueva o utilice la cámara web. Observe la predicción y el porcentaje de confianza. El docente puede proporcionar imágenes nuevas o desconocidas de otro grupo o centro.</li><li>Registre si el modelo ha acertado, dónde ha fallado y las posibles causas.</li><li><strong>Exportación opcional:</strong> Pulse «Export Model» y «Upload (hosted)» para utilizar el modelo en línea o descargarlo para usarlo localmente.</li></ol>
+<h2 class="activity-phase" data-source-id="" id="section-23">6. Reflexión y evaluación</h2>
+<h3 data-source-id="" id="section-24">Actividad 4: ética y limitaciones</h3>
+<p><strong>Debate:</strong> «¿Puede la IA sustituir el razonamiento humano?»</p>
+<ul>
+<li><strong>Presentaciones y estudio de caso:</strong> El alumnado presenta sus resultados a la clase. El docente utiliza un error para un estudio de caso, por ejemplo, una imagen mal clasificada.</li>
+<li><strong>Reflexión:</strong> El alumnado completa un Padlet, un formulario o una pizarra digital y comparte su opinión y las pruebas que la respaldan. Esta reflexión puede compartirse con los centros asociados.</li>
+<li><strong>Comentarios entre iguales:</strong> Revisar las reflexiones y los argumentos de los demás, incluidos los de los centros asociados cuando estén disponibles.</li><li><strong>Sesión opcional para compartir resultados:</strong> El alumnado crea presentaciones breves sobre su proyecto de IA y sus resultados, y después intercambia resultados o conjuntos de datos con centros asociados, por ejemplo, señales de tráfico de diferentes países. Celebrar una reunión virtual o compartir resultados y reflexiones de forma asíncrona mediante TwinSpace, Google Drive o Padlet. Debatir: ¿ha funcionado la IA de forma diferente con imágenes de otros lugares?, ¿ha sido más precisa en otros países?</li>
+</ul>
+<h3 data-source-id="" id="section-25">Aspectos destacados:</h3>
+<ul>
+<li>Se adapta a múltiples temas científicos: rocas, plantas, lentes, emociones y señales de tráfico.</li>
+<li>Fomenta la alfabetización digital, el pensamiento crítico y la conciencia ética.</li>
+<li>Integra de forma significativa los proyectos Erasmus+ y los valores europeos.</li>
+</ul>
+<div class="site-note" style="padding: 20px; text-align: center; font-family: sans-serif;">
+<div class="logos" style="display: flex; align-items: center; justify-content: center; gap: 20px; margin-bottom: 12px;">
+<img alt="Cofinanciado por la Unión Europea" class="eu-mark" src="../attachments/logo_eu.svg" style="height: 45px; width: auto; display: block;"/>
+<span class="erasmus-wordmark" aria-label="Erasmus+">Erasmus+</span>
+<a href="http://creativecommons.org/licenses/by/4.0/" rel="license" style="text-decoration: none; display: block;" target="_blank">
+<img alt="Licencia Creative Commons" src="https://i.creativecommons.org/l/by/4.0/88x31.png" style="border-width:0; height: 35px; width: auto; display: block;"/>
+</a>
+</div>
+<div class="copyright-text">
+<span style="font-size: 0.7rem; color: #444;">
+                    Cofinanciado por el programa Erasmus+ de la Unión Europea • 2024-1-HR01-KA220-SCH-000254267
+                </span>
+<br/>
+<span style="font-size: 0.7rem; color: #666;">
+                    Esta obra está disponible bajo la <a href="http://creativecommons.org/licenses/by/4.0/" rel="license" style="color: #666; text-decoration: underline;">Licencia Internacional Creative Commons Atribución 4.0</a>.
+                </span>
+</div>
+</div>
+</div>
+<script>
+        // Automatic PDF Download Tracker for GoatCounter
+        document.addEventListener('click', function(event) {
+            // Find if the clicked element (or its parent) is a link
+            var target = event.target.closest('a');
+            if (!target) return;
+
+            // Check if the link points to a PDF
+            if (target.href.match(/\.pdf$/i)) {
+                // Send the event to GoatCounter
+                if (window.goatcounter && window.goatcounter.count) {
+                    window.goatcounter.count({
+                        path: 'pdf-download: ' + target.getAttribute('href'),
+                        title: 'PDF Downloaded',
+                        event: true
+                    });
+                }
+            }
+        });
+    </script>
+</body>
+</html>

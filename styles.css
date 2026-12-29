@@ -82,6 +82,15 @@ body.landing .container {
     text-align: center;
 }
 
+body.landing .scenario-guide {
+    max-width: 860px;
+    text-align: left;
+}
+
+.scenario-guide-link a {
+    font-weight: 700;
+}
+
 .container::before {
     content: "";
     position: absolute;
@@ -198,6 +207,11 @@ h1 + p {
 }
 
 .site-note .eu-mark { height: 28px; width: auto; }
+
+@media screen and (max-width: 480px) {
+    .site-note { flex-direction: column; }
+    .site-note .logos { flex-wrap: wrap; }
+}
 
 .back-link {
     position: fixed;
@@ -362,6 +376,11 @@ th {
     font-weight: 700;
     color: var(--accent);
     border-bottom: 2px solid var(--accent-strong);
+}
+
+.scenario-page .activity-phase {
+    color: #983a09;
+    font-weight: 700;
 }
 
 tr:nth-child(even) {
@@ -798,4 +817,134 @@ body.scenario-food {
 
 .info-card a img:hover {
     opacity: 0.9;
+}
+
+
+/* Discreet PDF option in each scenario's title area */
+.hero .sub { margin-bottom: 0.6rem; }
+.scenario-pdf-link { margin: 0; text-align: right; font-size: 0.86rem; line-height: 1.4; }
+.scenario-pdf-link a { color: #5b6470; text-decoration: underline; text-underline-offset: 2px; }
+.scenario-pdf-link a:hover, .scenario-pdf-link a:focus-visible { color: #003399; }
+.scenario-pdf-button { min-width: 0; padding: 0; color: inherit; background: none; box-shadow: none; font: inherit; font-weight: 400; letter-spacing: 0; }
+.scenario-pdf-button::after { display: none; }
+.erasmus-wordmark { color: #003399; font-family: Arial, sans-serif; font-size: 1.1rem; font-weight: 700; letter-spacing: -0.04em; line-height: 1; white-space: nowrap; }
+
+/* Keep the scenario return link available while reading long pages. */
+body > .back-link { position: fixed; top: auto; right: auto; bottom: 1rem; left: 1rem; margin: 0; }
+
+@page { size: A4 portrait; margin: 16mm 15mm 18mm; }
+@media print {
+    body.scenario-page {
+        color: #212529;
+        background: #fff;
+        font-size: 10.5pt;
+        line-height: 1.45;
+        overflow: visible;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    body.scenario-page::before,
+    body.scenario-page::after { display: none; }
+    body.scenario-page > .language-selector,
+    body.scenario-page > .back-link,
+    body.scenario-page .downloads-section,
+    body.scenario-page .scenario-pdf-link { display: none !important; }
+    .scenario-page .container {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        overflow: visible;
+        animation: none;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+    }
+    .scenario-page .hero { break-inside: avoid; }
+    .scenario-page h1 {
+        font-size: 24pt;
+        color: #111827;
+        background: none;
+        background-image: none;
+        background-clip: border-box;
+        -webkit-background-clip: border-box;
+        -webkit-text-fill-color: #111827;
+        animation: none;
+    }
+    .scenario-page h2,
+    .scenario-page h3,
+    .scenario-page h4 { break-after: avoid; }
+    .scenario-page p,
+    .scenario-page li { orphans: 3; widows: 3; }
+    .scenario-page img { max-width: 100%; height: auto; }
+    .scenario-page table { max-width: 100%; break-inside: avoid; }
+    .scenario-page .site-note { break-inside: avoid; margin-top: 12mm; }
+}
+
+/* Inclusive teaching links and guides */
+.container .sen-panel {
+    margin: 0 auto 1.5rem;
+    padding: 1rem;
+    background: #f0f8fc;
+    border-radius: 14px;
+}
+.container .sen-panel h2 {
+    margin: 0;
+    border: 0;
+    padding: 0;
+    font-size: 1.25rem;
+    color: #114561;
+}
+.container .sen-panel p { margin: .25rem 0 .65rem; font-size: 1rem; }
+.sen-links { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; }
+.container .sen-links a {
+    padding: .45rem .8rem;
+    border-radius: .65rem;
+    background: #fff;
+    border: 1px solid #95b7ca;
+    text-decoration: none;
+    color: #144962;
+    font-size: .96rem;
+    font-weight: bold;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+.container .sen-links a:hover { background: #e2f2fa; text-decoration: underline; }
+.container .sen-entry { font-size: 1rem; text-align: right; margin: .4rem 0 0; }
+.container .sen-entry a { font-weight: bold; color: #104264; }
+body.sen-page > .back-link { position: static; display: inline-block; margin: 1rem 1rem 0; }
+.sen-guide h1 {
+    animation: none;
+    background: none;
+    color: #143b55;
+    -webkit-text-fill-color: currentColor;
+    font-size: clamp(1.6rem, 4vw, 2.45rem);
+    line-height: 1.25;
+}
+.sen-guide .sen-links { justify-content: start; margin: 1rem 0; }
+.sen-guide .sen-card { padding: .25rem 0; }
+.sen-guide .sen-card h2 {
+    font-size: 1.25rem;
+    margin: 1.1rem 0 .75rem;
+    line-height: 1.4;
+    scroll-margin-top: 1rem;
+}
+.sen-card:target, .sen-card:has(h2:target) { background: #f5faff; }
+.sen-guide summary { cursor: pointer; color: #104264; font-weight: bold; padding: .4rem 0; }
+.sen-guide .sen-prompt { border-left: 4px solid #11729d; padding: 1rem; background: #f0f8fc; }
+.sen-guide .logos { flex-wrap: wrap; }
+.sen-guide :focus-visible, .sen-panel a:focus-visible, .sen-entry a:focus-visible {
+    outline: 3px solid #164f80;
+    outline-offset: 2px;
+}
+@media (max-width: 640px) {
+    .sen-guide .sen-links a { flex: 1 1 100%; }
+    .container .sen-entry { text-align: left; }
+}
+@media print {
+    .sen-entry, .sen-links, .sen-page .back-link, .sen-page .language-selector,
+    .sen-page::before, .sen-page::after { display: none !important; }
+    .sen-page .container { box-shadow: none; padding: 0; margin: 0; border: 0; overflow: visible; animation: none; }
+    .sen-card { break-inside: avoid; }
 }
